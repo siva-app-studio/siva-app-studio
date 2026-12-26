@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1648" height="584" viewBox="0 0 1648 584" role="img" aria-labelledby="title desc">
+  <title id="title">Sivaramakrishnan M</title>
+  <desc id="desc">iOS and cross-platform developer in Chennai, India. A phone shows design system components that change theme as the color.primary token changes.</desc>
+  <defs>
+    <style>
+      :root {
+        --bg-1: #060913; --bg-2: #0a1022;
+        --text: #f4f6ff; --text-2: #b4bedd; --text-3: #8591b5;
+        --glass: rgba(255,255,255,0.075);
+        --chip-text: #eef1ff; --chip-value: #9aa6cc;
+        --ok: #34d399;
+        --grid: rgba(255,255,255,0.05);
+        --frame: rgba(255,255,255,0.09);
+        --shadow: rgba(0,0,0,0.45);
+      }
+      text { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+      .bg1 { stop-color: var(--bg-1); } .bg2 { stop-color: var(--bg-2); }
+      .grid-line { fill: none; stroke: var(--grid); stroke-width: 1; }
+      .frame { fill: none; stroke: var(--frame); stroke-width: 2; }
+      .glass { fill: var(--glass); }
+      .edge-a { stop-color: #ffffff; stop-opacity: 0.42; } .edge-b { stop-color: #ffffff; stop-opacity: 0.05; }
+      .shadow-a { stop-color: var(--shadow); } .shadow-b { stop-color: var(--shadow); stop-opacity: 0; }
+      .o1a { stop-color: #2563eb; stop-opacity: 0.62; } .o1b { stop-color: #2563eb; stop-opacity: 0; }
+      .o2a { stop-color: #7c3aed; stop-opacity: 0.55; } .o2b { stop-color: #7c3aed; stop-opacity: 0; }
+      .o3a { stop-color: #06b6d4; stop-opacity: 0.38; } .o3b { stop-color: #06b6d4; stop-opacity: 0; }
+      .o4a { stop-color: #db2777; stop-opacity: 0.4; } .o4b { stop-color: #db2777; stop-opacity: 0; }
+      .n1 { stop-color: #ffffff; } .n2 { stop-color: #e0e7ff; } .n3 { stop-color: #a5b4fc; }
+      .t1 { stop-color: #60a5fa; } .t2 { stop-color: #a78bfa; } .t3 { stop-color: #f472b6; }
+      .pill-text { fill: var(--text-2); font-size: 20px; font-weight: 500; }
+      .name { font-size: 92px; font-weight: 800; letter-spacing: -2.5px; }
+      .role { fill: var(--text-2); font-size: 34px; font-weight: 500; }
+      .place { fill: var(--text-3); font-size: 26px; font-weight: 500; }
+      .pin { fill: var(--text-3); }
+      .build { fill: var(--text); font-size: 40px; font-weight: 650; letter-spacing: -0.5px; }
+      .ghost { fill: transparent; }
+      .chip-text { fill: var(--chip-text); font-size: 19px; font-weight: 500; }
+      .chip-value { fill: var(--chip-value); font-size: 19px; font-weight: 500; }
+      .chip-icon { fill: none; stroke: var(--chip-text); stroke-width: 2.5; stroke-linecap: round; }
+      .ok { fill: var(--ok); }
+      .ring { fill: none; stroke: var(--ok); stroke-width: 2; }
+
+      @keyframes accent { 0%, 28% { fill: #0A84FF; } 33%, 61% { fill: #BF5AF2; } 66%, 94% { fill: #FF9F0A; } 100% { fill: #0A84FF; } }
+      @keyframes accent-stroke { 0%, 28% { stroke: #0A84FF; } 33%, 61% { stroke: #BF5AF2; } 66%, 94% { stroke: #FF9F0A; } 100% { stroke: #0A84FF; } }
+      @keyframes accent-stop { 0%, 28% { stop-color: #0A84FF; } 33%, 61% { stop-color: #BF5AF2; } 66%, 94% { stop-color: #FF9F0A; } 100% { stop-color: #0A84FF; } }
+      @keyframes v1 { 0%, 28% { opacity: 1; } 33%, 94% { opacity: 0; } 100% { opacity: 1; } }
+      @keyframes v2 { 0%, 28% { opacity: 0; } 33%, 61% { opacity: 1; } 66%, 100% { opacity: 0; } }
+      @keyframes v3 { 0%, 61% { opacity: 0; } 66%, 94% { opacity: 1; } 100% { opacity: 0; } }
+      @keyframes phrase {
+        0% { opacity: 0; transform: translateY(14px); }
+        3%, 22% { opacity: 1; transform: translateY(0); }
+        25%, 100% { opacity: 0; transform: translateY(-14px); }
+      }
+      @keyframes d1 { 50% { transform: translate(90px, 50px); } }
+      @keyframes d2 { 50% { transform: translate(-100px, 60px); } }
+      @keyframes d3 { 50% { transform: translate(70px, -60px); } }
+      @keyframes d4 { 50% { transform: translate(-70px, -40px); } }
+      @keyframes float { 50% { transform: translateY(-9px); } }
+      @keyframes pulse { 0% { transform: scale(1); opacity: 0.7; } 100% { transform: scale(2.8); opacity: 0; } }
+
+      .accent { fill: #0A84FF; animation: accent 12s ease-in-out infinite; }
+      .accent-stroke { fill: rgba(255,255,255,0.06); stroke: #0A84FF; stroke-width: 2; animation: accent-stroke 12s ease-in-out infinite; }
+      .accent-stop { stop-color: #0A84FF; animation: accent-stop 12s ease-in-out infinite; }
+      .v1 { animation: v1 12s ease-in-out infinite; }
+      .v2 { opacity: 0; animation: v2 12s ease-in-out infinite; }
+      .v3 { opacity: 0; animation: v3 12s ease-in-out infinite; }
+      .phrase { opacity: 0; animation: phrase 16s ease-in-out infinite; }
+      .p1 { opacity: 1; animation-delay: -1s; }
+      .p2 { animation-delay: -13s; }
+      .p3 { animation-delay: -9s; }
+      .p4 { animation-delay: -5s; }
+      .d1 { animation: d1 18s ease-in-out infinite; }
+      .d2 { animation: d2 22s ease-in-out infinite; }
+      .d3 { animation: d3 20s ease-in-out infinite; }
+      .d4 { animation: d4 16s ease-in-out infinite; }
+      .f1 { animation: float 7s ease-in-out infinite; }
+      .f2 { animation: float 8s ease-in-out -3s infinite; }
+      .pulse { opacity: 0; transform-box: fill-box; transform-origin: center; animation: pulse 2.4s ease-out infinite; }
+
+      @media (prefers-reduced-motion: reduce) {
+        .accent, .accent-stroke, .accent-stop, .v1, .v2, .v3, .phrase, .d1, .d2, .d3, .d4, .f1, .f2, .pulse { animation: none !important; }
+      }
+    </style>
+
+    <clipPath id="frame-clip"><rect width="1624" height="560" rx="36"/></clipPath>
+    <clipPath id="screen-clip"><rect x="1192" y="76" width="298" height="640" rx="45"/></clipPath>
+
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="bg1"/><stop offset="1" class="bg2"/></linearGradient>
+    <radialGradient id="o1"><stop offset="0" class="o1a"/><stop offset="1" class="o1b"/></radialGradient>
+    <radialGradient id="o2"><stop offset="0" class="o2a"/><stop offset="1" class="o2b"/></radialGradient>
+    <radialGradient id="o3"><stop offset="0" class="o3a"/><stop offset="1" class="o3b"/></radialGradient>
+    <radialGradient id="o4"><stop offset="0" class="o4a"/><stop offset="1" class="o4b"/></radialGradient>
+    <radialGradient id="grid-fade" cx="0.38" cy="0.45" r="0.7">
+      <stop offset="0" stop-color="#fff" stop-opacity="1"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="grid-mask"><rect width="1624" height="560" fill="url(#grid-fade)"/></mask>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse"><path class="grid-line" d="M44 0H0V44"/></pattern>
+    <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="edge-a"/><stop offset="1" class="edge-b"/></linearGradient>
+    <radialGradient id="chip-shadow"><stop offset="0" class="shadow-a"/><stop offset="1" class="shadow-b"/></radialGradient>
+    <linearGradient id="name-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" class="n1"/><stop offset="0.55" class="n2"/><stop offset="1" class="n3"/></linearGradient>
+    <linearGradient id="phrase-grad" x1="0" y1="0" x2="1" y2="0"><stop offset="0.25" class="t1"/><stop offset="0.6" class="t2"/><stop offset="1" class="t3"/></linearGradient>
+    <linearGradient id="titanium" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a3acc2"/><stop offset="0.45" stop-color="#3a4256"/><stop offset="1" stop-color="#8e97ad"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0" stop-color="#0f1838"/><stop offset="1" stop-color="#170d33"/>
+    </linearGradient>
+    <radialGradient id="screen-glow"><stop offset="0" class="accent-stop" stop-opacity="0.55"/><stop offset="1" class="accent-stop" stop-opacity="0"/></radialGradient>
+    <radialGradient id="phone-glow"><stop offset="0" class="accent-stop" stop-opacity="0.35"/><stop offset="1" class="accent-stop" stop-opacity="0"/></radialGradient>
+  </defs>
+
+  <g transform="translate(12 12)">
+    <g clip-path="url(#frame-clip)">
+      <rect width="1624" height="560" fill="url(#bg)"/>
+      <rect width="1624" height="560" fill="url(#grid)" mask="url(#grid-mask)"/>
+      <g class="d1"><circle cx="260" cy="40" r="460" fill="url(#o1)"/></g>
+      <g class="d2"><circle cx="1240" cy="-20" r="480" fill="url(#o2)"/></g>
+      <g class="d3"><circle cx="820" cy="640" r="420" fill="url(#o3)"/></g>
+      <g class="d4"><circle cx="1580" cy="560" r="360" fill="url(#o4)"/></g>
+
+      <!-- Intro -->
+      <rect x="104" y="104" width="322" height="46" rx="23" class="glass" stroke="url(#edge)" stroke-width="1.5"/>
+      <circle cx="130" cy="127" r="6.5" class="ring pulse"/>
+      <circle cx="130" cy="127" r="6.5" class="ok"/>
+      <text x="148" y="134" class="pill-text">Working on design systems</text>
+
+      <text x="100" y="262" class="name" fill="url(#name-grad)">Sivaramakrishnan M</text>
+      <text x="104" y="322" class="role">iOS and cross-platform developer</text>
+      <path class="pin" d="M116 343c-7.4 0-13.4 5.8-13.4 13 0 9.7 13.4 22 13.4 22s13.4-12.3 13.4-22c0-7.2-6-13-13.4-13zm0 18a5 5 0 1 1 0-10 5 5 0 0 1 0 10z"/>
+      <text x="138" y="368" class="place">Chennai, India</text>
+
+      <text x="104" y="456" class="build">I build</text>
+      <text x="104" y="456" class="build phrase p1"><tspan class="ghost">I build </tspan><tspan fill="url(#phrase-grad)">iOS apps in SwiftUI</tspan></text>
+      <text x="104" y="456" class="build phrase p2"><tspan class="ghost">I build </tspan><tspan fill="url(#phrase-grad)">cross-platform apps with Ionic</tspan></text>
+      <text x="104" y="456" class="build phrase p3"><tspan class="ghost">I build </tspan><tspan fill="url(#phrase-grad)">design systems</tspan></text>
+      <text x="104" y="456" class="build phrase p4"><tspan class="ghost">I build </tspan><tspan fill="url(#phrase-grad)">photo tools that run offline</tspan></text>
+
+      <!-- Phone -->
+      <ellipse cx="1341" cy="300" rx="330" ry="320" fill="url(#phone-glow)"/>
+      <rect x="1176" y="60" width="330" height="640" rx="60" fill="#0b1020" stroke="url(#titanium)" stroke-width="3"/>
+      <rect x="1186" y="70" width="310" height="630" rx="51" fill="#000"/>
+      <rect x="1192" y="76" width="298" height="640" rx="45" fill="url(#screen)"/>
+      <g clip-path="url(#screen-clip)">
+        <circle cx="1300" cy="170" r="280" fill="url(#screen-glow)"/>
+      </g>
+      <rect x="1291" y="90" width="100" height="30" rx="15" fill="#000"/>
+      <text x="1224" y="112" fill="#fff" font-size="18" font-weight="600">9:41</text>
+      <g fill="#fff">
+        <rect x="1414" y="106" width="4" height="6" rx="1"/><rect x="1420" y="103" width="4" height="9" rx="1"/>
+        <rect x="1426" y="100" width="4" height="12" rx="1"/><rect x="1432" y="97" width="4" height="15" rx="1" opacity="0.4"/>
+        <rect x="1446" y="100" width="24" height="12" rx="3.5" fill="none" stroke="#fff" stroke-opacity="0.85" stroke-width="1.5"/>
+        <rect x="1448.5" y="102.5" width="16" height="7" rx="2"/>
+        <rect x="1471.5" y="104" width="2" height="4" rx="1" opacity="0.85"/>
+      </g>
+
+      <text x="1214" y="174" fill="#fff" font-size="34" font-weight="700" letter-spacing="-0.5">Today</text>
+
+      <!-- Card with Avatar, Badge and progress -->
+      <rect x="1214" y="194" width="254" height="128" rx="16" fill="rgba(255,255,255,0.09)" stroke="rgba(255,255,255,0.18)"/>
+      <circle cx="1252" cy="236" r="22" class="accent"/>
+      <text x="1252" y="242.5" fill="#fff" font-size="17" font-weight="700" text-anchor="middle">SM</text>
+      <rect x="1286" y="224" width="104" height="12" rx="6" fill="rgba(255,255,255,0.62)"/>
+      <rect x="1286" y="244" width="70" height="10" rx="5" fill="rgba(255,255,255,0.3)"/>
+      <rect x="1404" y="222" width="48" height="24" rx="12" class="accent"/>
+      <text x="1428" y="239" fill="#fff" font-size="13" font-weight="700" text-anchor="middle">New</text>
+      <rect x="1232" y="288" width="218" height="8" rx="4" fill="rgba(255,255,255,0.16)"/>
+      <rect x="1232" y="288" width="146" height="8" rx="4" class="accent"/>
+
+      <!-- Toggle -->
+      <rect x="1214" y="352" width="128" height="12" rx="6" fill="rgba(255,255,255,0.5)"/>
+      <rect x="1402" y="340" width="66" height="36" rx="18" class="accent"/>
+      <circle cx="1450" cy="358" r="15" fill="#fff"/>
+
+      <!-- TextField -->
+      <rect x="1214" y="398" width="254" height="52" rx="14" class="accent-stroke"/>
+      <text x="1234" y="430" fill="rgba(255,255,255,0.5)" font-size="17">Search tokens</text>
+
+      <!-- Button -->
+      <rect x="1214" y="468" width="254" height="54" rx="27" class="accent"/>
+      <text x="1341" y="501" fill="#fff" font-size="19" font-weight="600" text-anchor="middle">Apply theme</text>
+
+      <!-- Floating tokens -->
+      <g class="f1">
+        <ellipse cx="1018" cy="184" rx="160" ry="22" fill="url(#chip-shadow)"/>
+        <rect x="856" y="104" width="322" height="60" rx="30" class="glass" stroke="url(#edge)" stroke-width="1.5"/>
+        <circle cx="888" cy="134" r="13" class="accent" stroke="#fff" stroke-width="2.5"/>
+        <text x="912" y="141" class="mono chip-text">color.primary</text>
+        <text x="1076" y="141" class="mono chip-value v1">#0A84FF</text>
+        <text x="1076" y="141" class="mono chip-value v2">#BF5AF2</text>
+        <text x="1076" y="141" class="mono chip-value v3">#FF9F0A</text>
+      </g>
+      <g class="f2">
+        <ellipse cx="1072" cy="466" rx="110" ry="20" fill="url(#chip-shadow)"/>
+        <rect x="964" y="390" width="214" height="56" rx="28" class="glass" stroke="url(#edge)" stroke-width="1.5"/>
+        <path class="chip-icon" d="M988 432v-10a14 14 0 0 1 14-14h10"/>
+        <text x="1026" y="425" class="mono chip-text">radius.lg</text>
+        <text x="1138" y="425" class="mono chip-value">16</text>
+      </g>
+    </g>
+    <rect width="1624" height="560" rx="36" class="frame"/>
+  </g>
+</svg>
