@@ -38,7 +38,6 @@ Projects are moving in one at a time, with their git history.
 ## Other public work
 
 - [ionic-starter-kit](https://github.com/siva-app-studio/ionic-starter-kit): Ionic starter in TypeScript
-- [Learning-Notes-](https://github.com/siva-app-studio/Learning-Notes-): notes on what I learn
 
 ## Tech I work with
 
