@@ -20,7 +20,7 @@ PostgreSQL ── Fastify API ──┬── React admin (edit tokens, live pre
 - Fastify API with bearer-token protected writes
 - React admin for editing themes and tokens
 - Swift package with SwiftUI components driven by those tokens
-- Ionic version of the same components and a messaging UI with a Liquid Glass look
+- Ionic version of the same components, for comparison with SwiftUI
 - Spec-driven workflow with OpenSpec
 
 ## Photo Funnel
@@ -29,6 +29,7 @@ PostgreSQL ── Fastify API ──┬── React admin (edit tokens, live pre
 
 ## Other public work
 
+- [ionic-chat](https://github.com/siva-app-studio/ionic-chat): a messaging UI in Ionic React with phone, tablet and desktop layouts and an iOS Liquid Glass look
 - [wedding-album-v1](https://github.com/siva-app-studio/wedding-album-v1): the first version of the album engine, with a face, quality and duplicate pipeline
 - [portable-monitor-stand](https://github.com/siva-app-studio/portable-monitor-stand): a parametric 3D-printable stand for portable monitors, written in Python with build123d
 - [ionic-angular-ui-kit](https://github.com/siva-app-studio/ionic-angular-ui-kit): an Angular and Ionic UI kit with more than 50 wrapper components, design tokens and a dark theme
