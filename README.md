@@ -31,7 +31,7 @@ PostgreSQL ── Fastify API ──┬── React admin (edit tokens, live pre
 
 - [wedding-album-v1](https://github.com/siva-app-studio/wedding-album-v1): the first version of the album engine, with a face, quality and duplicate pipeline
 - [portable-monitor-stand](https://github.com/siva-app-studio/portable-monitor-stand): a parametric 3D-printable stand for portable monitors, written in Python with build123d
-- [ionic-starter-kit](https://github.com/siva-app-studio/ionic-starter-kit): an Angular and Ionic UI kit with more than 50 wrapper components, design tokens and a dark theme
+- [ionic-angular-ui-kit](https://github.com/siva-app-studio/ionic-angular-ui-kit): an Angular and Ionic UI kit with more than 50 wrapper components, design tokens and a dark theme
 
 ## Tech I work with
 
