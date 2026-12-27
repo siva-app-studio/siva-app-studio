@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/siva-app-studio/studio"><img alt="studio" src="https://img.shields.io/badge/studio-all%20my%20projects-0A84FF?style=for-the-badge&logo=github&logoColor=white"></a>
   <a href="https://github.com/siva-app-studio/UIKit"><img alt="UIKit" src="https://img.shields.io/badge/UIKit-design%20system-BF5AF2?style=for-the-badge&logo=swift&logoColor=white"></a>
+  <a href="https://github.com/siva-app-studio/wedding-album-engine"><img alt="Photo Funnel" src="https://img.shields.io/badge/Photo%20Funnel-offline%20photo%20culling-0A84FF?style=for-the-badge&logo=python&logoColor=white"></a>
 </p>
 
 ## Featured project
@@ -23,21 +23,15 @@ PostgreSQL ── Fastify API ──┬── React admin (edit tokens, live pre
 - Ionic version of the same components and a messaging UI with a Liquid Glass look
 - Spec-driven workflow with OpenSpec
 
-## Everything in one place
+## Photo Funnel
 
-[**studio**](https://github.com/siva-app-studio/studio) holds all my projects in one repository, sorted by where each one is in its life.
-
-| Folder | What goes there |
-| --- | --- |
-| `projects/` | What I'm building now |
-| `labs/` | Starters, templates, notes and try-outs |
-| `archive/` | Finished or retired work, kept for reference |
-
-Projects are moving in one at a time, with their git history.
+**[wedding-album-engine](https://github.com/siva-app-studio/wedding-album-engine)** helps cut a wedding shoot down to the best photos in twelve steps: straighten, remove duplicates, check exposure and focus, and review each step by hand. It runs entirely on my Mac, with no cloud service, and never changes the original files. On a real 245-photo ceremony it narrowed the set to one photo.
 
 ## Other public work
 
-- [ionic-starter-kit](https://github.com/siva-app-studio/ionic-starter-kit): Ionic starter in TypeScript
+- [wedding-album-v1](https://github.com/siva-app-studio/wedding-album-v1): the first version of the album engine, with a face, quality and duplicate pipeline
+- [portable-monitor-stand](https://github.com/siva-app-studio/portable-monitor-stand): a parametric 3D-printable stand for portable monitors, written in Python with build123d
+- [ionic-starter-kit](https://github.com/siva-app-studio/ionic-starter-kit): an Angular and Ionic UI kit with more than 50 wrapper components, design tokens and a dark theme
 
 ## Tech I work with
 
